@@ -10,9 +10,11 @@ def create_app() -> FastAPI:
     settings = get_settings()
 
     app = FastAPI(
-        title=settings.app_name,
-        version=settings.app_version,
-    )
+    title="QRGuard API",
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None
+)
 
     app.add_middleware(
         CORSMiddleware,
