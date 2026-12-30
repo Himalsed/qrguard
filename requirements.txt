@@ -1,0 +1,24 @@
+QRGuard Gemini/API debugging fix
+
+1. Copy backend/requirements.txt into qrguard/backend/requirements.txt.
+2. Replace these backend files:
+   - app/services/gemini_service.py
+   - app/api/routes/scanner.py
+3. Replace frontend/src/services/api.js and frontend/src/App.jsx.
+4. Keep your existing backend/.env private. It must contain:
+   GEMINI_API_KEY=your_key
+   GEMINI_MODEL=your_available_model
+5. Install dependencies from backend:
+   cd /Users/himalsedhai/Projects/qrguard/backend
+   source /Users/himalsedhai/Projects/.venv/bin/activate
+   pip install -r requirements.txt
+6. Restart API:
+   python -m uvicorn app.main:app --reload
+7. Restart frontend:
+   cd /Users/himalsedhai/Projects/qrguard/frontend
+   npm run dev
+
+The updated API response includes ai_status and ai_error. A QR decode can succeed while AI analysis independently reports an error. Detailed Gemini exceptions are logged only in the backend terminal; API keys are never sent to the browser.
+
+Optional frontend .env:
+VITE_API_BASE_URL=http://127.0.0.1:8000/api/v1
