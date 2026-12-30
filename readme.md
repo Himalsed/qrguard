@@ -2,83 +2,38 @@
 
 ### Scan smart. Verify before you trust.
 
-QRGuard is an AI-powered QR code security analyzer designed to help users understand the content behind QR codes before interacting with them.
+QRGuard is an AI-powered QR code security analyzer that helps you understand what’s behind the QR code before you interact with it.
 
-QR codes are everywhere — restaurant menus, payment platforms, advertisements, websites, and product packaging. But not every QR code leads to a trustworthy destination.
+QR codes are everywhere – restaurants, payments, ads, websites, products etc. Not all of them lead to something good.
 
-QRGuard makes QR code inspection easier by decoding QR content and providing an AI-assisted explanation to help users make more informed decisions.
+QRGuard makes it easy to analyze a QR code by decoding the content and giving you an AI-powered explanation.
 
 ---
 
 ## Overview
 
-QRGuard combines QR code recognition, content analysis, and AI-powered insights in one simple interface.
+QRGuard combines QR code recognition, content analysis and AI-powered insights into one simple UI.
 
-Users can upload a QR code image, inspect its decoded content, and receive an AI-generated explanation of the destination or information encoded within it.
+Users can upload a QR code image, see what’s inside the QR code and get an AI-generated explanation of the info or url.
 
-The goal is simple: make QR code inspection more transparent and accessible.
+The idea is to make QR code inspection more transparent and easy.
 
 ## Features
 
 ### QR Code Scanning
-- Upload QR code images from your device.
-- Support for PNG and JPEG images.
-- Automatically decode QR code content.
-- Preview uploaded images before analysis.
+
+* Upload QR code image from your device
+* Supports PNG and JPEG images
+* Auto-decode the QR code content
+* See preview of the image before analyzing
 
 ### AI-Powered Analysis
-- AI-generated explanations of decoded QR content.
-- Contextual insights about URLs and other QR data.
-- Security-oriented observations to help users identify potential concerns.
-- Easy-to-understand analysis results.
+
+* An AI-generated explanation of the QR code content
+* Context around URLs etc in the QR code
+* Some security insights to help the user make a decision
+* Easy to understand
 
 ### Scan History
-- View previously scanned QR codes.
-- Review decoded content and previous results.
-- Keep track of recent scanning activity.
 
-### Dashboard
-- Overview of scanning activity.
-- Recent scan information.
-- Backend connection status.
-- Quick access to QR scanning.
-
-### User Experience
-- Clean and responsive dashboard.
-- Light and dark themes.
-- Settings and preferences.
-- Help and support section.
-
----
-
-## How It Works
-
-1. **Upload** — Select a QR code image from your device.
-2. **Decode** — QRGuard extracts the encoded information.
-3. **Analyze** — The decoded content is submitted for AI-assisted analysis.
-4. **Understand** — Review the decoded content and generated explanation.
-5. **Decide** — Use the information to make a more informed decision before interacting with the QR destination.
-
----
-
-## Technology Stack
-
-| Layer | Technology |
-|---|---|
-| Frontend | React, JavaScript, CSS |
-| Backend | Python, FastAPI |
-| QR Processing | OpenCV, NumPy |
-| AI Integration | Google Gemini API |
-| API Communication | REST API |
-
----
-
-## Security and Privacy
-
-QRGuard is designed to support safer QR code inspection, not to guarantee that a destination is safe.
-
-AI-generated analysis is informational and may be incomplete or inaccurate.
-
-**Important security notice:**
-- AI analysis does not guarantee that a URL or QR code is safe.
-- QRGuard does not guarantee protection against phishing, malware
+* Look at your past scans
