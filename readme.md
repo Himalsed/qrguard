@@ -82,3 +82,10 @@ AI-generated analysis is informational and may be incomplete or inaccurate.
 **Important security notice:**
 - AI analysis does not guarantee that a URL or QR code is safe.
 - QRGuard does not guarantee protection against phishing, malware
+
+
+- ## License
+
+QRGuard is open-source software licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this project under the terms of the MIT License.
