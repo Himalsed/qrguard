@@ -28,6 +28,11 @@ class Settings(BaseSettings):
         validation_alias="GEMINI_MODEL",
     )
 
+    web_risk_api_key: str | None = Field(
+        default=None,
+        validation_alias="WEB_RISK_API_KEY",
+    )
+
     model_config = SettingsConfigDict(
         env_file=BACKEND_DIR / ".env",
         extra="ignore",
