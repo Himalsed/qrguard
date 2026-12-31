@@ -1,6 +1,7 @@
-fastapi[standard]
+fastapi
+uvicorn[standard]
+python-dotenv
 google-genai
-opencv-python-headless
-numpy
-pydantic-settings
 python-multipart
+pydantic
+pydantic-settings
