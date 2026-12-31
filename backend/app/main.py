@@ -10,23 +10,21 @@ def create_app() -> FastAPI:
     settings = get_settings()
 
     app = FastAPI(
-    title="QRGuard API",
-    docs_url=None,
-    redoc_url=None,
-    openapi_url=None
-)
+        title="QRGuard API",
+        docs_url=None,
+        redoc_url=None,
+        openapi_url=None,
+    )
 
-  
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
-        "https://qrguard-mbt7.vercel.app",
-    ],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=[
+            "https://qrguard-mbt7.vercel.app",
+        ],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
 
     app.include_router(
         health.router,
