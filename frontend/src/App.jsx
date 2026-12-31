@@ -491,17 +491,22 @@ function Dashboard({ backendStatus, scanHistory, navigate }) {
         </div>
       </section>
 
-      <div className="notice">
-        <LockKeyhole size={19} />
+<div className="notice">
+  <LockKeyhole size={19} />
 
-        <div>
-          <strong>Security reminder</strong>
-          <p>
-            Decoding a QR code does not establish that its destination is safe.
-            Gemini provides a preliminary AI assessment of decoded content. It does not verify the destination website or query live threat-intelligence databases.
-          </p>
-        </div>
-      </div>
+  <div>
+    <strong>Security reminder</strong>
+    <p>
+      QRGuard checks URLs against Google's Web Risk threat
+      intelligence and uses Gemini to provide a preliminary
+      AI assessment. No known threats detected does not
+      guarantee that a destination is safe. Threat databases
+      may not identify every malicious website. Always verify
+      links before sharing personal information or making payments.
+    </p>
+  </div>
+</div>
+
     </>
   );
 }
